@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Sorter",
+  "version": "0.3.0",
+  "description": "全窓のタブを窓ごとに並べ、閉じてよさそうなタブに印を付けてまとめて閉じる",
+  "permissions": ["tabs", "tabGroups"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "action": { "default_title": "タブの片付け" },
+  "background": { "service_worker": "bg.js" }
+}
